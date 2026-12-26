@@ -12,7 +12,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v3
         with:
           gradle-version: '8.4'
-      - run: unzip -o SuperSyringes-stage3.zip -d mod
+      - run: unzip -o SuperSyringes-stage4.zip -d mod
       - run: gradle build --no-daemon
         working-directory: mod
       - uses: actions/upload-artifact@v4
